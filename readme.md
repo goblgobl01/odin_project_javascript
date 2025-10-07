@@ -1,0 +1,1 @@
+this repo is dedicated to learning java script with all the projects hopefully i can compelete this in 4 months
